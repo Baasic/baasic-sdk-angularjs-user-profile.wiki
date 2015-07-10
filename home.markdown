@@ -1,4 +1,4 @@
-## Key Value Module
+## User Profile Module
 
 Baasic AngularJS User Profile services and their functions can be found bellow. For further details please check the [API documentation](../../../baasic-rest-api/wiki)
 
