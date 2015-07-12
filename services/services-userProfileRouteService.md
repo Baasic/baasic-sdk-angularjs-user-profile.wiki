@@ -50,6 +50,62 @@ baasicUserProfileRouteService.parse('<route>/{?embed,fields,options}').expand({e
 ```
 
 
+### baasicUserProfileRouteService.acl.get() 
+
+Parses get user profile acl route; this URI template should be expanded with the Id of the user profile.
+
+
+**Example**:
+```js
+baasicUserProfileRouteService.acl.get.expand(
+	{id: '<profile-id>'}
+);
+```
+
+
+### baasicUserProfileRouteService.acl.update() 
+
+Parses update user profile acl route; this URI template should be expanded with the Id of the user profile.
+
+
+**Example**:
+```js
+baasicUserProfileRouteService.acl.update.expand(
+	{id: '<profile-id>'}
+);
+```
+
+
+### baasicUserProfileRouteService.acl.deleteByUser() 
+
+Parses deleteByUser user profile acl route which can be expanded with additional options. Supported items are:- `id` - Id of the user profile.- `accessAction` - Action abbreviation which identifies ACL policy assigned to the specified user and user profile resource.- `user` - A value which uniquely identifies user for which ACL policy needs to be removed.
+
+
+**Example**:
+```js
+baasicUserProfileRouteService.acl.deleteByUser.expand({
+    id: '<profile-id>', 
+    accessAction: '<access-action>', 
+    user: '<username>'
+});
+```
+
+
+### baasicUserProfileRouteService.acl.deleteByRole() 
+
+Parses deleteByUser user profile acl route which can be expanded with additional options. Supported items are:- `id` - Id of the user profile.- `accessAction` - Action abbreviation which identifies ACL policy assigned to the specified role and user profile resource.- `role` - A value which uniquely identifies role for which ACL policy needs to be removed.
+
+
+**Example**:
+```js
+baasicUserProfileRouteService.acl.deleteByRole.expand({
+    id: '<profile-id>', 
+    accessAction: '<access-action>', 
+    role: '<role-name>'
+});
+```
+
+
 
 * * *
 

@@ -123,6 +123,81 @@ baasicUserProfileService.routeService.get.expand(expandObject);
 ```
 
 
+### baasicUserProfileService.acl.get() 
+
+Returns a promise that is resolved once the get action has been performed. Success response returns a list of ACL policies established for the specified user profile resource.
+
+
+**Example**:
+```js
+baasicUserProfileService.acl.get({id: '<profile-id>'})
+.success(function (data) {
+  // perform success action here
+})
+.error(function (response, status, headers, config) {
+  // perform error handling here
+});
+```
+
+
+### baasicUserProfileService.acl.update() 
+
+Returns a promise that is resolved once the update acl action has been performed, this action creates new ACL policy for the specified user profile resource.
+
+
+**Example**:
+```js
+var options = {id : '<profile-id>'};
+var aclObj =  {
+ actionId: '<action-id'>,
+ roleId: '<roleId>',
+ userId: '<userId>'
+};
+options[baasicConstants.modelPropertyName] = aclObj;
+baasicUserProfileService.acl.update(options)
+.success(function (data) {
+  // perform success action here
+})
+.error(function (response, status, headers, config) {
+  // perform error handling here
+});
+```
+
+
+### baasicUserProfileService.acl.deleteByUser() 
+
+Returns a promise that is resolved once the removeByUser action has been performed. This action deletes ACL policy assigned to the specified user and user profile resource.
+
+
+**Example**:
+```js
+baasicUserProfileService.acl.removeByUser('<profile-id>', '<access-action>', '<username>')
+.success(function (data) {
+  // perform success action here
+})
+.error(function (response, status, headers, config) {
+  // perform error handling here
+});
+```
+
+
+### baasicUserProfileService.acl.deleteByRole() 
+
+Returns a promise that is resolved once the removeByRole action has been performed. This action deletes ACL policy assigned to the specified role and user profile resource.
+
+
+**Example**:
+```js
+baasicUserProfileService.acl.removeByRole('<profile-id>', '<access-action>', '<role-name>')
+.success(function (data) {
+  // perform success action here
+})
+.error(function (response, status, headers, config) {
+  // perform error handling here
+});
+```
+
+
 
 * * *
 
