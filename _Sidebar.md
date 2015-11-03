@@ -1,7 +1,7 @@
 **Baasic User Profile Navigation**
 
+ * [Home](home)
  * [baasicUserProfile.moduleDefinition](baasicUserProfile.moduleDefinition)
- * [home](home)
 
 * services
 
@@ -9,12 +9,12 @@
  * [companyService](services-companyService)
  * [organizationRouteService](services-organizationRouteService)
  * [organizationService](services-organizationService)
- * [userProfileRouteService](services-userProfileRouteService)
- * [userProfileService](services-userProfileService)
  * [skillRouteService](services-skillRouteService)
  * [skillService](services-skillService)
  * [userEducationRouteService](services-userEducationRouteService)
  * [userEducationService](services-userEducationService)
+ * [userProfileRouteService](services-userProfileRouteService)
+ * [userProfileService](services-userProfileService)
  * [userSkillRouteService](services-userSkillRouteService)
  * [userSkillService](services-userSkillService)
  * [userWorkRouteService](services-userWorkRouteService)
