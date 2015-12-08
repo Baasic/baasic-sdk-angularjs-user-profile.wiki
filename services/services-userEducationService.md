@@ -52,7 +52,7 @@ baasicUserEducationService.find({
 
 ### baasicUserEducationService.get() 
 
-Returns a promise that is resolved once the get action has been performed. Success response returns the user Education resource.
+Returns a promise that is resolved once the get action has been performed. Success response returns the user education resource.
 
 
 **Example**:

@@ -112,17 +112,6 @@ baasicUserProfileService.remove(userProfile)
 ```
 
 
-### baasicUserProfileService.routeService() 
-
-Provides direct access to `userProfileRouteService`.
-
-
-**Example**:
-```js
-baasicUserProfileService.routeService.get.expand(expandObject);
-```
-
-
 ### baasicUserProfileService.acl.get() 
 
 Returns a promise that is resolved once the get action has been performed. Success response returns a list of ACL policies established for the specified user profile resource.
@@ -195,6 +184,17 @@ baasicUserProfileService.acl.removeByRole('<profile-id>', '<access-action>', '<r
 .error(function (response, status, headers, config) {
   // perform error handling here
 });
+```
+
+
+### baasicUserProfileService.routeService() 
+
+Provides direct access to `userProfileRouteService`.
+
+
+**Example**:
+```js
+baasicUserProfileService.routeService.get.expand(expandObject);
 ```
 
 

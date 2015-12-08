@@ -8,7 +8,7 @@ Baasic User Education Route Service provides Baasic route templates which can be
 
 ### baasicUserEducationRouteService.find() 
 
-Parses find route which can be expanded with additional options. Supported items are: - `searchQuery` - A string referencing education properties using the phrase or BQL (Baasic Query Language) search.- `page` - A value used to set the page number, i.e. to retrieve certain education subset from the storage.- `rpp` - A value used to limit the size of result set per page.- `sort` - A string used to set the user profile property to sort the result collection by.- `embed` - Comma separated list of resources to be contained within the current representation.
+Parses find route which can be expanded with additional options. Supported items are: - `searchQuery` - A string referencing user education properties using the phrase or BQL (Baasic Query Language) search.- `page` - A value used to set the page number, i.e. to retrieve certain user education subset from the storage.- `rpp` - A value used to limit the size of result set per page.- `sort` - A string used to set the user education property to sort the result collection by.- `embed` - Comma separated list of resources to be contained within the current representation.
 
 
 **Example**:

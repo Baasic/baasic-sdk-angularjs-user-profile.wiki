@@ -8,7 +8,7 @@ Baasic User Work Route Service provides Baasic route templates which can be expa
 
 ### baasicUserWorkRouteService.find() 
 
-Parses find route which can be expanded with additional options. Supported items are: - `searchQuery` - A string referencing work properties using the phrase or BQL (Baasic Query Language) search.- `page` - A value used to set the page number, i.e. to retrieve certain work subset from the storage.- `rpp` - A value used to limit the size of result set per page.- `sort` - A string used to set the user profile property to sort the result collection by.- `embed` - Comma separated list of resources to be contained within the current representation.
+Parses find route which can be expanded with additional options. Supported items are: - `searchQuery` - A string referencing user work properties using the phrase or BQL (Baasic Query Language) search.- `page` - A value used to set the page number, i.e. to retrieve certain user work subset from the storage.- `rpp` - A value used to limit the size of result set per page.- `sort` - A string used to set the user work property to sort the result collection by.- `embed` - Comma separated list of resources to be contained within the current representation.
 
 
 **Example**:

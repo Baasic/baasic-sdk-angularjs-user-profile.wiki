@@ -8,7 +8,7 @@ Baasic Company Route Service provides Baasic route templates which can be expand
 
 ### baasicCompanyRouteService.find() 
 
-Parses find route which can be expanded with additional options. Supported items are: - `searchQuery` - A string referencing company properties using the phrase or BQL (Baasic Query Language) search.- `page` - A value used to set the page number, i.e. to retrieve certain company subset from the storage.- `rpp` - A value used to limit the size of result set per page.- `sort` - A string used to set the user profile property to sort the result collection by.- `embed` - Comma separated list of resources to be contained within the current representation.
+Parses find route which can be expanded with additional options. Supported items are: - `searchQuery` - A string referencing company properties using the phrase or BQL (Baasic Query Language) search.- `page` - A value used to set the page number, i.e. to retrieve certain company subset from the storage.- `rpp` - A value used to limit the size of result set per page.- `sort` - A string used to set the company property to sort the result collection by.- `embed` - Comma separated list of resources to be contained within the current representation.
 
 
 **Example**:
@@ -52,7 +52,7 @@ baasicCompanyRouteService.batch.create.expand({});
 
 ### baasicCompanyRouteService.batch.remove() 
 
-Parses remove route; this must be expanded with a list of company Ids which need to be removed.
+Parses remove route; this must be expanded with a list of company identifiers which need to be removed.
 
 
 **Example**:
