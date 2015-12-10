@@ -1,6 +1,6 @@
 ## User Profile Module
 
-Baasic AngularJS User Profile services and their functions can be found bellow. For further details please check the [API documentation](../../../baasic-rest-api/wiki)
+Baasic AngularJS User Profile services and their functions can be found bellow. For further details please check the [API documentation](../../baasic-rest-api/wiki)
 
 ### SDK Documentation
 * [Baasic Application Settings SDK Documentation](../../baasic-sdk-angularjs-app-settings/wiki)
