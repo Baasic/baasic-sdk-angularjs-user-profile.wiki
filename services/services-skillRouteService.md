@@ -52,12 +52,12 @@ baasicSkillRouteService.batch.create.expand({});
 
 ### baasicSkillRouteService.batch.remove() 
 
-Parses remove route; this must be expanded with a list of skill identifiers which need to be removed.
+Parses remove route; this URI template does not expose any additional options.
 
 
 **Example**:
 ```js
-baasicSkillRouteService.batch.remove.expand({skillIds: <skillIds>);              
+baasicSkillRouteService.batch.remove.expand({});              
 ```
 
 
@@ -68,7 +68,7 @@ Parses update route; this URI template does not expose any additional options.
 
 **Example**:
 ```js
-baasicSkillRouteService.batch.create.expand({});              
+baasicSkillRouteService.batch.update.expand({});              
 ```
 
 

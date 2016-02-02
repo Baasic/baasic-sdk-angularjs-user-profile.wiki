@@ -52,12 +52,12 @@ baasicOrganizationRouteService.batch.create.expand({});
 
 ### baasicOrganizationRouteService.batch.remove() 
 
-Parses remove route; this must be expanded with a list of organization identifiers which need to be removed.
+Parses remove route; this URI template does not expose any additional options.
 
 
 **Example**:
 ```js
-baasicOrganizationRouteService.batch.remove.expand({organizationIds: <organizationIds>);              
+baasicOrganizationRouteService.batch.remove.expand();              
 ```
 
 
@@ -68,7 +68,7 @@ Parses update route; this URI template does not expose any additional options.
 
 **Example**:
 ```js
-baasicOrganizationRouteService.batch.create.expand({});              
+baasicOrganizationRouteService.batch.update.expand({});              
 ```
 
 

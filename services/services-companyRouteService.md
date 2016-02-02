@@ -52,12 +52,12 @@ baasicCompanyRouteService.batch.create.expand({});
 
 ### baasicCompanyRouteService.batch.remove() 
 
-Parses remove route; this must be expanded with a list of company identifiers which need to be removed.
+Parses remove route; this URI template does not expose any additional options.
 
 
 **Example**:
 ```js
-baasicCompanyRouteService.batch.remove.expand({companyIds: <companyIds>);              
+baasicCompanyRouteService.batch.remove.expand({});              
 ```
 
 
@@ -68,7 +68,7 @@ Parses update route; this URI template does not expose any additional options.
 
 **Example**:
 ```js
-baasicCompanyRouteService.batch.create.expand({});              
+baasicCompanyRouteService.batch.update.expand({});              
 ```
 
 
