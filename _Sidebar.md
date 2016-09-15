@@ -13,6 +13,8 @@
  * [skillService](services-skillService)
  * [userEducationRouteService](services-userEducationRouteService)
  * [userEducationService](services-userEducationService)
+ * [userProfileAvatarRouteService](services-userProfileAvatarRouteService)
+ * [userProfileAvatarService](services-userProfileAvatarService)
  * [userProfileRouteService](services-userProfileRouteService)
  * [userProfileService](services-userProfileService)
  * [userSkillRouteService](services-userSkillRouteService)
