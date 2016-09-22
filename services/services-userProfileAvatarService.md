@@ -170,7 +170,7 @@ Returns a promise that is resolved once the create file stream action has been p
 
 **Example**:
 ```js
-baasicUserProfileAvatarService.streams.create('<file-id>', '<path'>, <blob>)
+baasicUserProfileAvatarService.streams.create('<file-id>', '<filename'>, <blob>)
 .success(function (data) {
  // perform success action here
 })

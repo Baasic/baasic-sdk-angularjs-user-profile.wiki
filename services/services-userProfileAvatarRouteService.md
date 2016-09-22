@@ -45,14 +45,14 @@ baasicUserProfileAvatarRouteService.streams.get.expand(
 
 ### baasicUserProfileAvatarRouteService.streams.create() 
 
-Parses create route; this route should be expanded with the path which indicates where the stream will be saved as well with id of the profile.
+Parses create route; this route should be expanded with the filename which indicates where the stream will be saved as well with id of the profile.
 
 
 **Example**:
 ```js
 baasicUserProfileAvatarRouteService.streams.create.expand(
     {
-        path: '<path>',
+        filename: '<filename>',
         id: '<file-id>'
     },
 );               
